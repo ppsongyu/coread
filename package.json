@@ -8,13 +8,14 @@
     "coread": "./cli.mjs"
   },
   "scripts": {
-    "start": "node server.mjs",
+    "start": "node railway.mjs",
     "dev": "npx vite",
     "build": "npx vite build",
     "test": "node --test",
     "check": "tsc -p web/tsconfig.json --noEmit && node --check server.mjs && node --check lib/backup.mjs && node --check lib/reading-events.mjs",
     "mcp": "node mcp-stdio.mjs",
-    "mcp:sse": "node mcp-sse.mjs"
+    "mcp:sse": "node mcp-sse.mjs",
+    "start:local": "node server.mjs"
   },
   "keywords": [
     "mcp",
